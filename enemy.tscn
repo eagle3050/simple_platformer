@@ -7,7 +7,7 @@
 radius = 29.017237
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4gyqm"]
-size = Vector2(63, 20)
+size = Vector2(20, 13)
 
 [node name="Enemy" type="CharacterBody2D" groups=["enemy"]]
 script = ExtResource("1_4gyqm")
@@ -29,5 +29,5 @@ position = Vector2(-120, 0)
 [node name="HeadDetect" type="Area2D" parent="." groups=["head_detect"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HeadDetect"]
-position = Vector2(0.5, -35)
+position = Vector2(0, -31.5)
 shape = SubResource("RectangleShape2D_4gyqm")

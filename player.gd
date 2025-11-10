@@ -36,9 +36,14 @@ func _physics_process(delta: float) -> void:
 	if is_on_floor() and not played_land_anim:
 		played_land_anim = true
 		animation_player.play("land")
+		jump()
 	if not is_on_floor():
 		played_land_anim = false
-		
+	
+	if Input.is_action_just_pressed("ground_pound"):
+		print("uh ")
+		velocity.y = 3500
+	
 		
 	move_and_slide()
 func jump():
